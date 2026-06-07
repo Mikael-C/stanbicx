@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #0B0F19;
+    color: #F3F4F6;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Custom premium styling */
+.glassmorphism {
+  background: rgba(22, 31, 48, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(36, 50, 73, 0.6);
+}
+
+.gradient-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(99, 102, 241, 0.15) 0%, rgba(11, 15, 25, 0) 70%);
+}
+
+.input-style {
+  @apply w-full px-4 py-3 bg-dark-input border border-dark-border rounded-lg text-dark-text focus:outline-none focus:ring-2 focus:ring-brand-primary/50 focus:border-brand-primary transition-all duration-200 placeholder-gray-500;
+}
+
+.btn-primary {
+  @apply w-full py-3 px-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-semibold rounded-lg shadow-md shadow-blue-900/30 hover:shadow-indigo-800/40 hover:-translate-y-0.5 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 active:translate-y-0;
+}
+
+.btn-secondary {
+  @apply w-full py-3 px-4 bg-dark-card border border-dark-border text-gray-300 hover:bg-dark-input hover:text-white font-semibold rounded-lg transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-gray-600;
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+::-webkit-scrollbar-thumb {
+  background: #243249;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3B82F6;
+}
